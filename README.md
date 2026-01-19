@@ -1,6 +1,6 @@
-# Store Intake – Lite (Interview Exercise)
+# Store Intake
 
-Small WinForms app used for a 15-minute debugging exercise. The project intentionally contains a few bugs and missing validations.
+Small WinForms app used for a 30-minute debugging exercise. The project intentionally contains a few bugs and missing validations.
 
 ## Requirements Covered
 - Form fields: customer name, phone, product, category, quantity, order date, duration
@@ -31,4 +31,5 @@ Small WinForms app used for a 15-minute debugging exercise. The project intentio
 8. Show a user-friendly error message when an exception occurs.
 9. Fix the Save button event handler (wired to multiple actions; clears before save).
 10. Fix a UI threading issue in Save (background task updates UI via continuation).
+
 
